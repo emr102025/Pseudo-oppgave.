@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Playlist</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h2>My Music Genres</h2>
+      <nav>
+        <ul class="genres">
+          <li><a href="#pop">Pop</a></li>
+          <li><a href="#">Rock</a></li>
+          <li><a href="#jazz">Jazz</a></li>
+          <li><a href="#">Classical</a></li>
+          <li><a href="#electronic">Electronic</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div>
+      <img
+        src="./assets/images/music.png"
+        alt="A sign saysing 'you are what you listen to' with bookshelfs on the sides."
+      />
+    </div>
+    <section class="hero-section">
+      <h1>Welcome to my music world</h1>
+      <p>
+        A place to enjoy and relax my diversity of music genres through the
+        evolution of the life of music.
+      </p>
+      <a href="#genre-info" class="button" id="btn">Explore the music</a>
+    </section>
+    <section id="genre-info">
+      <div class="info-box" id="pop">
+        <h3>Pop</h3>
+        <p>
+          Pop music is known for its catchy melodies and universal appeal. It
+          often focuses on memorable choruses, simple structures, and upbeat
+          rhythms that make it easy to enjoy for listeners of all ages. Pop
+          evolves constantly as it blends elements from other genres, keeping
+          the sound fresh and modern.
+        </p>
+        <img
+          src="./assets/images/pop.png"
+          alt="Messy table with a electronic piano og headphones."
+        />
+        <button class="button" id="info-btn">Spotify</button>
+      </div>
+      <div class="info-box" id="jazz">
+        <h3>Jazz</h3>
+        <p>
+          Jazz features improvisation, swing rhythms, and expressive solos. It's
+          a genre built on musical freedom, where musicians interact and respond
+          to one another in real time. Jazz can range from smooth and relaxing
+          to energetic and complex, making it one of the most diverse and
+          creative music styles.
+        </p>
+        <img src="./assets/images/jazz.png" alt="" />
+        <button class="button" id="info-btn">Spotify</button>
+      </div>
+      <div class="info-box" id="electronic">
+        <h3>Electronic</h3>
+        <p>
+          Electronic music is created using digital instruments and
+          synthesizers. Producers shape sound through beats, effects, and
+          layered textures, resulting in everything from gentle ambient
+          soundscapes to powerful dance tracks. The genre is known for
+          innovation and constantly exploring new sonic possibilities.
+        </p>
+        <img
+          src="./assets/images/electronic.png"
+          alt="DJ mixing table with lights in a dark room."
+        />
+        <button class="button" id="info-btn">Spotify</button>
+      </div>
+    </section>
+    <section class="search-holder">
+      <h4>If you feel like browsing some other genres</h4>
+      <input type="text" placeholder="Search genres..." class="search" />
+      <button class="button" id="search-btn">Search</button>
+    </section>
+  </body>
+</html>
